@@ -1,9 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home Loan Cash-in-Hand Calculator (India)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Home Loan Upfront Cash Calculator (India) – Stamp Duty &amp; More</title>
+<meta name="description" content="Free India home loan calculator: see the total upfront cash needed – down payment, stamp duty, registration, GST, broker and bank fees – plus your EMI.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://meru.design/india-home-loan-cash-calculator.html">
+<meta name="theme-color" content="#0b7a75">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Your Site Name">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Home Loan Upfront Cash Calculator (India)">
+<meta property="og:description" content="Free India home loan calculator: see the total upfront cash needed – down payment, stamp duty, registration, GST, broker and bank fees – plus your EMI.">
+<meta property="og:url" content="https://meru.design/india-home-loan-cash-calculator.html">
+<meta property="og:image" content="https://meru.design/imgs/home-loan-cash-calculator-1200x630.png">
+<meta property="og:image:alt" content="Home loan upfront cash calculator for India">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Home Loan Upfront Cash Calculator (India)">
+<meta name="twitter:description" content="Free India home loan calculator: see the total upfront cash needed – down payment, stamp duty, registration, GST, broker and bank fees – plus your EMI.">
+<meta name="twitter:image" content="https://meru.design/imgs/home-loan-cash-calculator-1200x630.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Home Loan Upfront Cash Calculator (India)",
+ "url": "https://meru.design/india-home-loan-cash-calculator.html",
+ "description": "Free India home loan calculator: see the total upfront cash needed – down payment, stamp duty, registration, GST, broker and bank fees – plus your EMI.",
+ "applicationCategory": "FinanceApplication",
+ "operatingSystem": "Any (web browser)",
+ "browserRequirements": "Requires JavaScript",
+ "inLanguage": "en-IN",
+ "audience": {
+  "@type": "Audience",
+  "geographicArea": {
+   "@type": "Country",
+   "name": "India"
+  }
+ },
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "INR"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much cash do I need to buy a house with a home loan in India?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "More than just the down payment. You also pay stamp duty, registration, any GST, broker fees, bank processing and legal charges from your own pocket. With the default example in this calculator (a ₹50 lakh property in Karnataka with an 80% loan), the total upfront cash comes to roughly 30% of the price."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the maximum home loan a bank can give against a property?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "RBI’s loan-to-value limits are 90% for loans up to ₹30 lakh, 80% for ₹30–75 lakh and 75% above ₹75 lakh. Banks may lend less based on your income, credit score and their own valuation of the property."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does a home loan cover stamp duty and registration charges?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually not. Banks lend against the property value and generally expect you to pay stamp duty, registration and other transaction costs yourself, so keep them in your cash budget. Policies vary, so confirm with your lender."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is GST charged on a house?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "GST applies to under-construction properties, commonly 1% for affordable housing and 5% for other homes. Ready-to-move-in homes and resale properties with an occupancy certificate have no GST. Pick the right option in the calculator."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is stamp duty calculated?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Stamp duty is charged on the higher of the sale price and the government guidance (circle) value, at a rate set by your state that often depends on buyer type or property value. Enter the guidance value in the calculator to see its effect."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which states does this calculator support?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Karnataka, Delhi, Gujarat, Haryana, Kerala, Maharashtra, Rajasthan, Tamil Nadu, Telangana and Uttar Pradesh have presets, and you can enter the rates for any other state manually. Rates change, so verify them on your state’s official portal."
+   }
+  }
+ ]
+}
+</script>
 <style>
 :root{
   --bg:#eef2f6; --card:#ffffff; --ink:#16213a; --muted:#5b6780; --line:#d6dde8;
@@ -24,7 +122,7 @@ h1{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;margin:0 0 6px;letter-spac
 .sub{color:var(--muted);margin:0 0 22px;max-width:62ch}
 .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
 @media(max-width:820px){.grid{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card{background:var(--card);border-radius:5px;padding:20px}
 .card h2{font-size:1.05rem;margin:0 0 14px}
 fieldset{border:0;padding:0;margin:0 0 20px}
 fieldset:last-of-type{margin-bottom:0}
@@ -45,7 +143,7 @@ select option{background:var(--card);color:var(--ink)}
 .hint button:focus-visible{outline:2px solid var(--accent)}
 .result{position:sticky;top:16px}
 @media(max-width:820px){.result{position:static}}
-.big{background:var(--accent-soft);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+.big{background:var(--accent-soft);border-radius:5px;padding:16px 18px;margin-bottom:16px}
 .big .lbl{font-size:.88rem;color:var(--muted)}
 .big .amt{font-size:clamp(1.9rem,5vw,2.6rem);font-weight:750;letter-spacing:-.02em;line-height:1.15;color:var(--accent)}
 .big .meta{font-size:.88rem;color:var(--muted)}
@@ -60,22 +158,36 @@ tr.grp td{font-weight:650;padding-top:14px;border-bottom:2px solid var(--line)}
 tr.sub td{color:var(--muted);font-size:.85rem;padding-left:12px}
 tr.tot td{font-weight:750;border-bottom:0;font-size:1rem;padding-top:12px}
 .loan{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-.loan div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.loan div{background:var(--bg);border-radius:5px;padding:10px 12px}
 .loan small{color:var(--muted);display:block;font-size:.78rem}
 .loan strong{font-size:1.05rem}
-.warn{background:var(--warn-bg);color:var(--warn);border-radius:9px;padding:9px 12px;font-size:.85rem;margin-top:12px;display:none}
+.warn{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:9px 12px;font-size:.85rem;margin-top:12px;display:none}
 .disc{margin-top:20px;font-size:.84rem;color:var(--muted)}
 .disc strong{color:var(--ink)}
 .disc ul{margin:8px 0 0;padding-left:20px}
 .reset{margin-top:14px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:8px 14px;font:inherit;font-size:.88rem;cursor:pointer}
 .reset:hover{border-color:var(--accent)}
 .reset:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.content{margin-top:20px}
+.content h2{font-size:1.15rem;margin:0 0 10px}
+.content h2:not(:first-child){margin-top:26px}
+.content p,.content li{color:var(--muted);font-size:.95rem;max-width:75ch}
+.content p{margin:0 0 10px}
+.content ul{margin:0 0 10px;padding-left:20px}
+.content strong{color:var(--ink)}
+.content details{background:var(--bg);border-radius:5px;padding:12px 14px;margin-bottom:8px}
+.content summary{font-weight:650;color:var(--ink);cursor:pointer;font-size:.97rem}
+.content summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.content details p{margin:10px 0 0}
+.foot{margin-top:24px;font-size:.84rem;color:var(--muted)}
+.foot a{color:var(--accent)}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>Home loan cash-in-hand calculator</h1>
-  <p class="sub">See how much cash you need to arrange on your own: the down payment the bank won’t fund, plus stamp duty, registration, brokerage and other upfront costs. Every value is editable.</p>
+<main class="wrap">
+  <h1>Home loan cash-in-hand calculator for India</h1>
+  <p class="sub">See how much cash you need to arrange on your own when buying a home with a loan: the down payment the bank won’t fund, plus stamp duty, registration, GST, brokerage and other upfront costs. Every value is editable.</p>
+  <noscript><p class="sub">This calculator needs JavaScript to run. Please enable it to see your total upfront cash and EMI.</p></noscript>
 
   <div class="grid">
     <form class="card" onsubmit="return false" autocomplete="off">
@@ -205,7 +317,32 @@ tr.tot td{font-weight:750;border-bottom:0;font-size:1rem;padding-top:12px}
   </div>
 
   <div class="disc" id="disc"></div>
-</div>
+
+  <section class="card content" aria-labelledby="about">
+    <h2 id="about">What upfront cash do you need for a home loan in India?</h2>
+    <p>A home loan rarely covers the full cost of buying a home. The bank funds a percentage of the property value (the loan-to-value ratio) and you arrange the rest, plus a set of one-time costs that most buyers forget to budget for. This calculator adds them all up so you know your real cash requirement before you book a flat or sign an agreement.</p>
+    <p>The total upfront cash includes:</p>
+    <ul>
+      <li><strong>Down payment:</strong> the part of the price the bank does not lend.</li>
+      <li><strong>Stamp duty and registration:</strong> state charges, often with cess, surcharge or metro cess on top.</li>
+      <li><strong>GST:</strong> applicable on under-construction properties.</li>
+      <li><strong>Broker charges:</strong> usually a percentage of the price.</li>
+      <li><strong>Bank costs:</strong> loan processing fee with GST, mortgage deed charges, legal and valuation fees.</li>
+      <li><strong>Other one-time costs:</strong> society corpus fund, advance maintenance, utility deposits, khata or mutation and documentation.</li>
+    </ul>
+    <h2>How to use the calculator</h2>
+    <p>Enter the property price, the loan percentage, the interest rate and the tenure. Choose your state to load its stamp duty and registration presets, then adjust any value to match your own case. The total, the cost breakdown and your monthly EMI update instantly.</p>
+    <h2>Frequently asked questions</h2>
+    <details><summary>How much cash do I need to buy a house with a home loan in India?</summary><p>More than just the down payment. You also pay stamp duty, registration, any GST, broker fees, bank processing and legal charges from your own pocket. With the default example in this calculator (a ₹50 lakh property in Karnataka with an 80% loan), the total upfront cash comes to roughly 30% of the price.</p></details>
+    <details><summary>What is the maximum home loan a bank can give against a property?</summary><p>RBI’s loan-to-value limits are 90% for loans up to ₹30 lakh, 80% for ₹30–75 lakh and 75% above ₹75 lakh. Banks may lend less based on your income, credit score and their own valuation of the property.</p></details>
+    <details><summary>Does a home loan cover stamp duty and registration charges?</summary><p>Usually not. Banks lend against the property value and generally expect you to pay stamp duty, registration and other transaction costs yourself, so keep them in your cash budget. Policies vary, so confirm with your lender.</p></details>
+    <details><summary>Is GST charged on a house?</summary><p>GST applies to under-construction properties, commonly 1% for affordable housing and 5% for other homes. Ready-to-move-in homes and resale properties with an occupancy certificate have no GST. Pick the right option in the calculator.</p></details>
+    <details><summary>How is stamp duty calculated?</summary><p>Stamp duty is charged on the higher of the sale price and the government guidance (circle) value, at a rate set by your state that often depends on buyer type or property value. Enter the guidance value in the calculator to see its effect.</p></details>
+    <details><summary>Which states does this calculator support?</summary><p>Karnataka, Delhi, Gujarat, Haryana, Kerala, Maharashtra, Rajasthan, Tamil Nadu, Telangana and Uttar Pradesh have presets, and you can enter the rates for any other state manually. Rates change, so verify them on your state’s official portal.</p></details>
+  </section>
+
+  <p class="foot"><a href="https://meru.design">Made by Meru</a></p>
+</main>
 
 <script>
 (function(){
